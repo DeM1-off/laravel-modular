@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.7.0] - 2026-12-19
+
 ### Changed
 - Laravel 13 is now actually covered by the test suite: `orchestra/testbench`
   `^11.0` was added to the dev requirements and the CI matrix.
@@ -156,7 +158,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Test suite (Pest + Testbench), PHPStan (Larastan) config, Pint config, and a
   GitHub Actions CI workflow.
 
-[Unreleased]: https://github.com/dem1-off/laravel-modular/compare/1.6.0...HEAD
+[Unreleased]: https://github.com/dem1-off/laravel-modular/compare/1.7.0...HEAD
+[1.7.0]: https://github.com/dem1-off/laravel-modular/compare/1.6.0...1.7.0
 [1.6.0]: https://github.com/dem1-off/laravel-modular/compare/1.5.0...1.6.0
 [1.5.0]: https://github.com/dem1-off/laravel-modular/compare/1.4.0...1.5.0
 [1.4.0]: https://github.com/dem1-off/laravel-modular/compare/1.3.0...1.4.0

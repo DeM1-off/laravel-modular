@@ -5,6 +5,15 @@ All notable changes are tracked in
 following [Keep a Changelog](https://keepachangelog.com/) and
 [Semantic Versioning](https://semver.org/).
 
+## 1.7.0 — 2026-12-19
+
+### Changed
+- Laravel 13 is covered by the test suite (testbench `^11` in dev requirements
+  and CI).
+- Dev tooling accepts Pest `^3|^4|^5`, Larastan `^3.16` and Pint `^1.33`.
+- CI runs PHP 8.3, 8.4 and 8.5 against testbench `^10` and `^11`, with both
+  `prefer-stable` and `prefer-lowest` dependencies.
+
 ## 1.6.0 — 2026-08-31
 
 ### Added
