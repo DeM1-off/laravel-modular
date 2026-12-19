@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+- Laravel 13 is now actually covered by the test suite: `orchestra/testbench`
+  `^11.0` was added to the dev requirements and the CI matrix.
+- Dev tooling accepts Pest `^3.0|^4.0|^5.0` (Composer picks the newest one the
+  PHP version allows), Larastan `^3.16` and Pint `^1.33`.
+- CI now runs PHP 8.3, 8.4 and 8.5 against testbench `^10` and `^11`, each with
+  both `prefer-stable` and `prefer-lowest` dependencies; static analysis and the
+  security audit run on PHP 8.5.
+
 ## [1.6.0] - 2026-08-31
 
 ### Added
